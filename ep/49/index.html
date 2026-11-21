@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EP.41 AI 잘 쓰는 사람은 같은 말 두 번 안 해요 · 이거 모르는 마케터 없게 해주세요</title>
+<meta name="description" content="AI한테 같은 피드백을 매번 반복하지 않게, 피드백을 규칙 파일에 쌓게 하는 법. 처음 한 번 넣는 요청문 · 매번 쓰는 한 줄 · 이 계정 규칙 목차 일부 · 막혔을 때.">
+<meta property="og:title" content="EP.41 AI 잘 쓰는 사람은 같은 말 두 번 안 해요">
+<meta property="og:description" content="피드백을 규칙 파일에 쌓게 하는 법.">
+<meta property="og:image" content="https://ai-marketing-honey.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">이거 모르는 마케터 없게 해주세요</a>
+    <a class="handle" href="https://www.instagram.com/ai.marketing.honey/" aria-label="인스타그램 @ai.marketing.honey" title="@ai.marketing.honey"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+  </header>
+
+  <div class="hero">
+    <span class="chip">EP.41 · Claude 규칙 메모</span>
+    <h1>AI 잘 쓰는 사람은<br><span class="hl">같은 말 두 번 안 해요</span></h1>
+    <p class="lead">AI가 내 말을 못 알아듣는 게 아니에요. 대화가 끝나면 잊어버릴 뿐이에요. <b>피드백을 받을 때마다 규칙 파일에 한 줄씩 적게 하면</b>, 다음 작업은 그 파일부터 읽고 시작해요. 이 계정은 그렇게 쌓인 규칙이 100개가 넘어요.</p>
+    <figure class="shot"><img src="../../assets/img/ep49/manual.jpg" alt="짧은 메모가 규칙 106개짜리 매뉴얼이 된 장면" width="900" height="900" loading="lazy"><figcaption>릴스 30편 만드는 동안 규칙 19개 → 106개(이 계정 릴스 규칙 파일 기준)</figcaption></figure>
+    <div class="meta"><span class="chip ghost">처음 한 번 요청문</span><span class="chip ghost">매번 쓰는 한 줄</span><span class="chip ghost">규칙 목차 일부</span><span class="chip ghost">막혔을 때</span></div>
+  </div>
+
+  <nav class="toc" data-auto></nav>
+
+  <section>
+    <h2><span class="n">01</span>처음 한 번: 규칙 파일 만드는 첫 문장</h2>
+    <div class="tool" id="t1">
+      <span class="num">1</span>
+      <h3>Claude Code (폴더에서 일할 때)</h3>
+      <p class="lead">작업 폴더에 규칙 파일을 두고, 피드백이 오면 Claude가 직접 적어요</p>
+      <p><b>준비물</b>: Claude 유료 플랜, 작업할 폴더 하나</p>
+      <p class="lab">작업 폴더를 열고 처음 한 번 👇</p>
+      <div class="prompt dark" id="t1-ask"><div class="label">규칙 파일 만드는 첫 문장</div><pre>이 폴더에 CLAUDE.md 파일을 만들어 줘. 앞으로 우리 작업 규칙을 여기에 쌓을 거야.
+
+1. 내가 피드백을 주면, 다음에도 지켜야 할 건 CLAUDE.md에 규칙 한 줄로 적어 줘.
+   (무엇을 · 왜 · 날짜, 내가 한 말은 따옴표로 그대로)
+2. 이미 비슷한 규칙이 있으면 새로 쓰지 말고 그 줄을 고쳐 줘.
+3. 규칙은 [카피 · 디자인 · 보고서]처럼 주제별로 묶어 줘.
+4. 새 작업을 시작할 땐 CLAUDE.md부터 읽고, 지킨 규칙을 마지막에 한 줄로 알려 줘.</pre><div class="tip">[ ] 칸만 내 업무 주제로 바꾸면 돼요.</div></div>
+      <p class="result">✅ 받는 결과: 폴더에 CLAUDE.md가 생기고, 이후 피드백이 규칙으로 쌓여요. Claude Code는 이 파일을 작업 시작 때 알아서 읽어요.</p>
+    </div>
+    <div class="tool" id="t2">
+      <span class="num">2</span>
+      <h3>Claude 앱 · 웹 (프로젝트로 일할 때)</h3>
+      <p class="lead">파일 대신 프로젝트 지침에 규칙을 쌓아요</p>
+      <div class="links"><a href="https://claude.ai/projects" target="_blank" rel="noopener">Claude 프로젝트</a></div>
+      <p><b>준비물</b>: 프로젝트 하나(예: "인스타 콘텐츠")</p>
+      <div class="prompt dark" id="t2-ask"><div class="label">대화 끝에 한 번</div><pre>이번 대화에서 내가 고쳐 달라고 한 것 중 다음에도 지켜야 할 걸
+"규칙 한 줄" 목록으로 정리해 줘. 프로젝트 지침에 붙여 넣을 거야.</pre></div>
+      <p class="result">✅ 받는 결과: 규칙 목록 → 프로젝트 지침에 붙여 넣으면 그 프로젝트의 새 대화가 전부 이 규칙을 알고 시작해요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>매번: 피드백을 쌓게 하는 한 줄</h2>
+    <figure class="shot"><img src="../../assets/img/ep49/nag.jpg" alt="같은 지적을 여러 번 반복하는 말풍선들" width="900" height="900" loading="lazy"><figcaption>규칙 파일 전에 실제로 여러 번 했던 지적들</figcaption></figure>
+    <p class="muted" style="margin:12px 0">피드백을 준 뒤 이 한 줄만 붙이면 돼요.</p>
+    <div class="cmd"><code>방금 말한 거, 규칙으로 적어 둬.</code></div>
+    <p class="muted" style="margin:12px 0">규칙이 쌓였는데 또 같은 실수를 하면 👇</p>
+    <div class="prompt dark" id="t3-ask"><div class="label">어긴 규칙 찾게 하기</div><pre>CLAUDE.md 다시 읽고, 방금 결과에서 어긴 규칙을 찾아서 고쳐 줘.
+왜 놓쳤는지도 한 줄로 알려 주고, 필요하면 규칙 문장을 더 분명하게 고쳐 줘.</pre></div>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>이 계정 규칙 목차 일부</h2>
+    <p class="muted" style="margin-bottom:12px">릴스 규칙 파일의 큰 목차와, 실제로 피드백에서 생긴 규칙 몇 줄이에요.</p>
+    <ul style="padding-left:18px;line-height:1.9">
+      <li><b>주제 고르기</b> — 구독자가 내일 바로 따라 할 수 있는 것인가</li>
+      <li><b>대본</b> — 직전 두 편 대본을 열어 보고, 흐름 · 문장이 겹치지 않게</li>
+      <li><b>훅</b> — 툴 이름은 첫 3초에 꺼내지 않기 · 결과물 먼저</li>
+      <li><b>표기</b> — 툴 이름은 글로 쓸 땐 영어, 읽을 땐 한글 발음</li>
+      <li><b>녹음</b> — 같은 목소리 · 같은 속도로 고정, 받아쓰기로 오독 확인</li>
+      <li><b>썸네일</b> — 직전 편과 다른 폼 · 다른 배경 톤</li>
+      <li><b>화면</b> — 그림 · 캡처 위에 글자 얹지 않기</li>
+      <li><b>숫자</b> — 직접 확인한 값만, 촬영 직전에 다시 확인</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span>막혔을 때</h2>
+    <div class="faq">
+      <details><summary>규칙이 너무 많아져서 오히려 헷갈려요.</summary><div class="a">한 달에 한 번 정리를 시켜요.<div class="cmd"><code>CLAUDE.md에서 겹치는 규칙은 합치고, 더 안 쓰는 건 지워 줘.</code></div></div></details>
+      <details><summary>규칙을 적었는데 가끔 또 어겨요.</summary><div class="a">가장 중요한 규칙을 파일 맨 위로 올리고, 위의 '어긴 규칙 찾게 하기' 요청문을 써요. 규칙 문장이 애매하면 Claude가 더 분명하게 고쳐 줘요.</div></details>
+      <details><summary>ChatGPT에서도 되나요?</summary><div class="a">같은 방식으로 돼요. 대화 끝에 규칙 목록을 받아 프로젝트 지침(또는 맞춤 설정)에 붙여 넣어요.</div></details>
+    </div>
+  </section>
+
+  <section data-toc="skip">
+    <h2><span class="n">05</span>출처</h2>
+    <ul class="muted" style="padding-left:18px;line-height:1.8">
+      <li>규칙 수: 이 계정 릴스 규칙 파일의 목록 항목 — 2026-10-18 첫 버전 19개 → 2026-11-21 106개(작업 기록 기준).</li>
+    </ul>
+  </section>
+
+  <nav class="next">
+    <a href="../48/"><small>← 같이 보면 좋은 편</small>EP.39 AI 둘이 대화시켰더니 결과물이 달라졌다</a>
+    <a href="../../" style="text-align:right"><small>목록</small>전체 회차 보기</a>
+  </nav>
+
+  <div class="cta">
+    <b>실무에서 바로 쓰는 AI 활용법, 하나씩 올려요.</b>
+    <p style="color:#c8ccd6;margin-top:6px;font-size:14px">대행사에서 AI 교육하는 현직 마케터가 정리해요.</p>
+    <a href="https://www.instagram.com/ai.marketing.honey/">인스타에서 팔로우</a>
+  </div>
+
+  <footer>
+    개인 정리 노트예요. Anthropic · OpenAI와는 관계가 없고 협찬받지 않았어요. 2026-11-21 기준이에요. 방문 통계를 위해 Google 애널리틱스를 쓸 수 있어요.
+  </footer>
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
