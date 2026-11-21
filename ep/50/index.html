@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EP.40 인스타 편집 앱에 AI 스위치 생겼다 · 이거 모르는 마케터 없게 해주세요</title>
+<meta name="description" content="인스타그램 무료 편집 앱 Edits 맥 버전의 자동화 스위치를 켜고 Claude Code를 이어, 말 한 줄로 컷 · 자막 · 효과음을 넣는 법. 설치 · 스위치 켜기 · 연결 한 줄 · 편집 요청문 · 막혔을 때.">
+<meta property="og:title" content="EP.40 인스타 편집 앱에 AI 스위치 생겼다">
+<meta property="og:description" content="Edits 맥 버전 + Claude Code로 말 한 줄 편집하는 법.">
+<meta property="og:image" content="https://ai-marketing-honey.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">이거 모르는 마케터 없게 해주세요</a>
+    <a class="handle" href="https://www.instagram.com/ai.marketing.honey/" aria-label="인스타그램 @ai.marketing.honey" title="@ai.marketing.honey"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+  </header>
+
+  <div class="hero">
+    <span class="chip">EP.40 · 인스타 Edits × Claude Code</span>
+    <h1>인스타 편집 앱에<br><span class="hl">AI 스위치 생겼다</span></h1>
+    <p class="lead">인스타그램이 만든 무료 편집 앱 <b>Edits</b>가 맥에 나왔어요. 설정에 있는 <b>자동화(Automation) 스위치</b>를 켜고 Claude Code를 이어 주면, 말 한 줄로 컷 · 자막 · 효과음을 넣어요. 결과가 파일 하나가 아니라 <b>Edits 편집 화면 그대로</b> 남아서, 아쉬운 데만 손으로 고치고 앱에서 바로 인스타에 올릴 수 있어요.</p>
+    <figure class="shot"><img src="../../assets/img/ep50/editor.jpg" alt="Edits 편집 화면: 위에 미리보기, 아래 타임라인에 잘린 클립 · 파란 자막 칸 · 분홍 효과음 칸" width="960" height="626" loading="lazy"><figcaption>영상 속 실제 화면 — 이번 릴스 날것(36.8초)을 넣고 한 줄 요청한 결과(26초 · 자막 8줄 · 효과음 7개)</figcaption></figure>
+    <div class="meta"><span class="chip ghost">준비물</span><span class="chip ghost">스위치 켜기</span><span class="chip ghost">연결 한 줄</span><span class="chip ghost">편집 요청문</span><span class="chip ghost">막혔을 때</span></div>
+  </div>
+
+  <nav class="toc" data-auto></nav>
+
+  <section>
+    <h2><span class="n">01</span>준비물</h2>
+    <div class="tool" id="t1">
+      <span class="num">1</span>
+      <h3>Edits for Mac</h3>
+      <p class="lead">인스타그램이 만든 무료 영상 편집 앱의 맥 버전(2026-11-05 출시)</p>
+      <div class="links"><a href="https://edits.instagram.com/desktop/" target="_blank" rel="noopener">공식 다운로드</a></div>
+      <p><b>준비물</b>: Apple 칩(M1 이상) 맥 · macOS 15.1 이상 · 인스타그램 계정(앱에서 로그인)</p>
+      <p class="result">✅ 받는 결과: 응용 프로그램 폴더에 Edits가 생기고, 인스타 계정으로 로그인돼요.</p>
+      <p class="caution">⚠️ 맥 전용이에요. 윈도우 버전은 아직 없어요. 맥과 폰 사이에 같은 프로젝트를 이어 편집하는 기능도 아직 없어요(저장한 음원 · 텍스트 스타일만 넘어가요).</p>
+    </div>
+    <div class="tool" id="t2">
+      <span class="num">2</span>
+      <h3>Claude Code</h3>
+      <p class="lead">맥에서 돌아가는 Claude — Edits를 대신 조작해요</p>
+      <div class="links"><a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a></div>
+      <p><b>준비물</b>: Claude 유료 플랜 · 같은 맥(웹 claude.ai에서는 안 돼요)</p>
+      <p class="lab">🍎 맥 터미널 — 최신 버전으로 올리기 👇</p>
+      <div class="cmd"><code>claude update</code></div>
+      <p class="result">✅ 받는 결과: 최신 Claude Code로 올라가요(이 편은 2.1.330에서 확인).</p>
+      <p class="caution">⚠️ 옛 버전(2.1.296)에서는 Edits 연결이 'tools fetch failed'로 실패했어요. 꼭 먼저 올려 주세요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>Edits에서 자동화 스위치 켜기</h2>
+    <div class="tool" id="t3">
+      <span class="num">3</span>
+      <h3>설정 → Automation → Enable Automation Server</h3>
+      <p class="lead">오른쪽 위 프로필 사진(설정) → 왼쪽 메뉴 <b>Automation</b> → 맨 위 스위치를 켜요</p>
+      <figure class="shot"><img src="../../assets/img/ep50/automation.jpg" alt="Edits 설정의 Automation 화면: Enable Automation Server 스위치, Port 19501, Access token(가림), Connect an AI client의 Claude Code · Codex · Muse 복사 버튼" width="960" height="1116" loading="lazy"><figcaption>Access token은 가렸어요. 내 화면에서는 보여요.</figcaption></figure>
+      <p class="result">✅ 받는 결과: 이 맥 안에서만 접속되는 주소(http://127.0.0.1:19501/mcp)와 Access token이 생겨요.</p>
+      <p class="caution">⚠️ Access token은 비밀번호처럼 다뤄 주세요. 있으면 스위치가 켜져 있는 동안 내 프로젝트를 편집할 수 있어요. 화면 녹화 · 캡처에 나왔다면 <b>Regenerate</b>로 새로 받고 아래 연결을 다시 해요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>Claude Code에 연결하기(한 번만)</h2>
+    <div class="tool" id="t4">
+      <span class="num">4</span>
+      <h3>Claude Code 줄의 Copy → 터미널에 붙여 넣기</h3>
+      <p class="lead">같은 Automation 화면 아래 'Connect an AI client'에서 <b>Claude Code</b> 옆 Copy를 눌러요. 토큰까지 들어간 명령이 복사돼요.</p>
+      <p class="lab">복사되는 명령 모양 👇 (토큰 자리는 내 것으로 들어가요)</p>
+      <div class="cmd"><code>claude mcp add --transport http --scope user metapilot-native http://127.0.0.1:19501/mcp --header "Authorization: Bearer 내_토큰"</code></div>
+      <p class="lab">연결 확인 👇</p>
+      <div class="cmd"><code>claude mcp list</code></div>
+      <p class="result">✅ 받는 결과: 목록에 <b>metapilot-native … ✔ Connected</b>가 보여요.</p>
+      <p>💡 Edits에서 <b>프로젝트를 하나 연 상태</b>로 Claude Code를 새로 시작하세요. 시작 화면에서 연결하면 프로젝트 관리 도구(32개)만 보이고, 프로젝트를 열면 편집 도구가 274개까지 늘어나요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span>편집 요청문</h2>
+    <p class="muted" style="margin-bottom:12px">영상 파일은 <b>~/Movies(동영상) 폴더 안</b>에 두세요. Edits는 그 폴더 밖의 파일을 못 불러와요.</p>
+    <p class="lab">영상 속 한 줄 그대로 👇</p>
+    <div class="prompt dark" id="edit-one"><div class="label">한 줄 요청</div><pre>~/Movies/[폴더]/[파일 이름].mp4 Edits로 편집해 줘.
+버벅인 데 다 잘라 주고, 자막이랑 효과음도 넣어 줘.</pre><div class="tip">[ ] 칸만 내 파일로 바꾸면 돼요.</div></div>
+    <p class="lab">조금 더 꼼꼼하게 👇</p>
+    <div class="prompt dark" id="edit-detail"><div class="label">릴스 한 편 마무리 요청</div><pre>~/Movies/[폴더]/[파일 이름].mp4 를 Edits 열린 프로젝트에 넣고 편집해 줘.
+1. 말 없는 구간이랑 같은 말 되풀이한 데는 잘라 줘. 문장 사이 숨은 0.2초 정도 남겨 줘.
+2. 한국어 자막을 넣고, 밝은 화면에서도 읽히는 스타일로 맞춰 줘.
+3. 장면이 바뀌는 자리마다 효과음을 넣어 줘. 말소리보다 작게.
+4. 다 하면 몇 군데 잘랐는지, 자막 몇 줄인지, 효과음 몇 개인지 알려 줘.
+내보내기랑 인스타 게시는 하지 마. 그건 내가 볼게.</pre></div>
+    <p class="result">✅ 받는 결과: Edits 타임라인에 잘린 클립 · 자막 칸 · 효과음 칸이 그대로 생겨요(이 편: 36.8초 → 26초, 자막 8줄, 효과음 7개).</p>
+    <figure class="shot"><img src="../../assets/img/ep50/tweak.jpg" alt="Edits 자막 편집 패널에서 한 줄을 'Edits 맥 설정에서 스위치 켜고, Claude Code랑 이어 주면 끝'으로 고친 화면" width="960" height="475" loading="lazy"><figcaption>아쉬운 자막은 오른쪽 Captions 패널에서 바로 고쳐요</figcaption></figure>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span>마무리 · 인스타에 올리기</h2>
+    <p>타임라인을 한 번 재생해 보고, 아쉬운 컷 · 자막만 손으로 고쳐요. 오른쪽 위 <b>Export</b>를 누르면 'Ready to share' 화면이 뜨고, <b>Share to Instagram</b>으로 바로 올릴 수 있어요. 게시 버튼은 꼭 직접 눌러 주세요.</p>
+    <figure class="shot"><img src="../../assets/img/ep50/share.jpg" alt="Edits 내보내기 뒤 Ready to share 화면과 Share to Instagram · Reveal in Finder 버튼" width="640" height="670" loading="lazy"></figure>
+  </section>
+
+  <section>
+    <h2><span class="n">06</span>막혔을 때</h2>
+    <div class="faq">
+      <details><summary>"tools fetch failed" · "Invalid result for tools/list"가 떠요.</summary><div class="a">Claude Code가 옛 버전이에요. 올리고 Claude Code를 새로 시작해요.<div class="cmd"><code>claude update</code></div></div></details>
+      <details><summary>Claude가 편집 도구가 없다고 해요(자르기 · 자막 기능을 못 찾아요).</summary><div class="a">Edits 시작 화면에서 연결해서 그래요. Edits에서 프로젝트(빈 것도 돼요)를 하나 연 다음, Claude Code를 새로 시작해요.</div></details>
+      <details><summary>파일을 못 불러와요.</summary><div class="a">영상을 ~/Movies(동영상) 폴더 안으로 옮겨요. Edits는 그 폴더 밖의 파일을 못 읽어요.</div></details>
+      <details><summary>잘 되다가 갑자기 연결이 안 돼요.</summary><div class="a">Edits 설정 → Automation에서 스위치를 껐다 켜요. Edits 앱이 켜져 있어야 연결돼요.</div></details>
+      <details><summary>윈도우에서도 되나요?</summary><div class="a">아직 안 돼요. Edits 데스크톱은 Apple 칩 맥 전용이에요(2026-11 기준).</div></details>
+    </div>
+  </section>
+
+  <section data-toc="skip">
+    <h2><span class="n">07</span>출처</h2>
+    <ul class="muted" style="padding-left:18px;line-height:1.8">
+      <li>Edits for Mac 출시 — Social Media Today, 2026-11-05</li>
+      <li>설정 · 연결 · 도구 수 · 편집 결과는 2026-11-21 이 맥에서 직접 확인(Edits 456.0.0 · Claude Code 2.1.330)</li>
+      <li>Automation(MCP) 기능은 공식 문서가 아직 없어서, 앱 업데이트로 화면 · 이름이 바뀔 수 있어요</li>
+    </ul>
+  </section>
+
+  <nav class="next">
+    <a href="../48/"><small>← 같이 보면 좋은 편</small>EP.39 AI 둘이 대화시켰더니 결과물이 달라졌다</a>
+    <a href="../../" style="text-align:right"><small>목록</small>전체 회차 보기</a>
+  </nav>
+
+  <div class="cta">
+    <b>실무에서 바로 쓰는 AI 활용법, 하나씩 올려요.</b>
+    <p style="color:#c8ccd6;margin-top:6px;font-size:14px">대행사에서 AI 교육하는 현직 마케터가 정리해요.</p>
+    <a href="https://www.instagram.com/ai.marketing.honey/">인스타에서 팔로우</a>
+  </div>
+
+  <footer>썸네일 그림은 AI로 만들었어요. 화면은 모두 실제 캡처예요.</footer>
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
