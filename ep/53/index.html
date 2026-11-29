@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EP.44 AI로 만든 보고서, 이 숫자 어디서? · 이거 모르는 마케터 없게 해주세요</title>
+<meta name="description" content="엑셀을 그대로 Claude Data에 올리면 숫자마다 출처가 붙은 대시보드가 나와요. 요청문 한 줄 · 출처 보는 법 · 숫자에 바로 질문하기 · 막혔을 때.">
+<meta property="og:title" content="EP.44 AI로 만든 보고서, 이 숫자 어디서?">
+<meta property="og:description" content="엑셀 → Claude Data 대시보드 · 숫자 출처 확인 · 숫자에 바로 질문하기.">
+<meta property="og:image" content="https://ai-marketing-honey.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">이거 모르는 마케터 없게 해주세요</a>
+    <a class="handle" href="https://www.instagram.com/ai.marketing.honey/" aria-label="인스타그램 @ai.marketing.honey" title="@ai.marketing.honey"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+  </header>
+
+  <div class="hero">
+    <span class="chip">EP.44 · Claude Data</span>
+    <h1>AI로 만든 보고서,<br><span class="hl">이 숫자 어디서?</span></h1>
+    <p class="lead">"이 숫자 어디서 나온 거예요?" — AI가 써 준 숫자라 바로 대답을 못 하고, 다시 물어보고 찾는 동안 식은땀 나죠. <b>원본 엑셀을 그대로 Claude Data에 올리면</b>, 숫자마다 어디서 어떻게 나왔는지 눌러서 확인할 수 있는 대시보드가 나와요. 궁금한 숫자에는 바로 질문하면 돼요.</p>
+    <figure class="shot"><img src="../../assets/img/ep53/dash.jpg" alt="엑셀 한 파일로 만든 Claude Data 광고 성과 대시보드 — 합계 카드와 계산식" width="1100" height="666" loading="lazy"><figcaption>실제로 만든 대시보드 — 가상 브랜드 허니 뷰티 11월 광고 성과 예시 데이터(480행)</figcaption></figure>
+    <div class="meta"><span class="chip ghost">요청문 한 줄</span><span class="chip ghost">출처 보는 법</span><span class="chip ghost">숫자에 바로 질문</span><span class="chip ghost">막혔을 때</span></div>
+  </div>
+
+  <nav class="toc" data-auto></nav>
+
+  <section>
+    <h2><span class="n">01</span>대시보드 만드는 요청문</h2>
+    <div class="tool" id="t1">
+      <span class="num">1</span>
+      <h3>엑셀 그대로 올리고 · 한 줄</h3>
+      <p class="lead">영상에서 쓴 요청문 그대로예요. [ ] 칸만 내 엑셀에 맞게 바꿔요</p>
+      <div class="links"><a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a><a href="https://claude.com/blog/sheets-whiteboards-data" target="_blank" rel="noopener">Claude Data 소개(공식)</a></div>
+      <p><b>준비물</b>: Claude 유료 요금제(Pro 이상), 숫자가 든 엑셀(.xlsx) 또는 CSV 파일</p>
+      <p class="lab">새 대화에 엑셀을 첨부하고 👇</p>
+      <div class="prompt dark" id="t1-ask"><div class="label">대시보드 요청문</div><pre>이 엑셀로 [11월 광고 성과] 대시보드 만들어 줘.
+숫자마다 어디서 나왔는지 보이게, [전환율이랑 ROAS]는 계산식까지 보이게.</pre><div class="tip">가계부 · 매출 · 인스타 인사이트 엑셀도 같은 한 줄로 돼요. [ ] 안만 바꿔요.</div></div>
+      <p class="result">✅ 받는 결과: 이번 시연에선 약 5분 40초 뒤 대시보드가 나왔어요. 요약 문장 · 합계 카드 5개(카드마다 "G열 '광고비(원)' 전체 행 합계"처럼 원본 열 표시 · 비율은 계산식과 대입값) · 일별 추이 · 매체별 ROAS 막대 · 매체별/캠페인별 표. 합계는 원본 엑셀로 검산해 보니 전부 맞았어요.</p>
+      <p>💡 Claude 답 안내로는 다음 달엔 출처 패널에서 파일만 바꾸면 숫자가 다시 계산된다고 해요(이번엔 직접 해 보진 않았어요).</p>
+      <p class="caution">⚠️ 대시보드를 공유하면, 연 사람은 첨부한 원본 파일 전체도 볼 수 있어요. 보여 주면 안 되는 열은 빼고 올려요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>숫자 출처 보는 법</h2>
+    <div class="tool" id="t2">
+      <span class="num">2</span>
+      <h3>'소스'를 먼저 열고 숫자 누르기</h3>
+      <p class="lead">숫자 하나가 어떤 데이터에서 어떤 식으로 나왔는지 바로 떠요</p>
+      <p><b>①</b> 대시보드 오른쪽 위 <b>소스</b> 버튼(원통 모양)을 눌러요 → 숫자 밑에 점선이 생겨요.<br><b>②</b> 궁금한 숫자를 눌러요 → 패널에 출처 이름 · 설명 · 값, 그리고 <b>수식</b>(원본 데이터와 계산 코드)과 <b>결과</b>가 떠요.</p>
+      <figure class="shot"><img src="../../assets/img/ep53/click.jpg" alt="광고비 숫자를 누르자 오른쪽 소스 패널에 11월 전체 합계와 비율 출처가 뜬 화면" width="1100" height="430" loading="lazy"><figcaption>광고비 53,108,500을 누른 화면 — 오른쪽에 출처와 수식</figcaption></figure>
+      <p class="result">✅ 받는 결과: "이 숫자 어디서?"에 "G열 광고비 전체 행 합계예요"처럼 바로 답할 수 있어요.</p>
+      <p class="caution">⚠️ 소스를 안 열고 숫자를 누르면 아무것도 안 떠요. (Claude 답에는 "숫자를 클릭하면 출처가 보인다"고 나왔는데, 실제로는 소스를 먼저 열어야 했어요.)</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>숫자에 바로 질문하기</h2>
+    <div class="tool" id="t3">
+      <span class="num">3</span>
+      <h3>'Claude에게 질문하기'</h3>
+      <p class="lead">숫자를 누르면 뜨는 버튼이에요. 그 숫자가 채팅에 첨부된 채로 물어볼 수 있어요</p>
+      <figure class="shot"><img src="../../assets/img/ep53/ask.jpg" alt="요약 문장의 290.9를 누르자 Claude에게 질문하기 버튼이 뜬 화면" width="1100" height="125" loading="lazy"></figure>
+      <p class="lab">버튼을 누르고 👇</p>
+      <div class="prompt dark" id="t3-ask"><div class="label">영상에서 한 질문</div><pre>네이버 ROAS가 왜 이렇게 높아? 어느 캠페인 때문이야?</pre></div>
+      <figure class="shot"><img src="../../assets/img/ep53/answer.jpg" alt="Claude 답 — 특정 캠페인 하나 때문이 아니고 네이버가 4개 캠페인 모두에서 ROAS 1위" width="900" height="730" loading="lazy"><figcaption>실제 답(34초) — 캠페인별 ROAS와 매출 비중부터</figcaption></figure>
+      <p class="result">✅ 받는 결과: 34초 만에 "특정 캠페인 하나 때문이 아니라, 네이버가 클릭 단가(CPC 366원 · 다른 매체 435~592원)가 가장 낮고 전환율(3.04%)이 가장 높아서 같은 돈으로 전환이 두 배 가까이 났다"는 답. 숫자는 원본 엑셀로 검산해 보니 맞았어요. "검색 매체라 구매 의도가 높을 것"은 데이터로 확인 못 하는 추정이라고 따로 표시해 줬어요.</p>
+      <p>💡 "이 숫자 원본 몇 행으로 계산했어?", "지난달이랑 비교해 줘"처럼 팀장님이 할 법한 질문을 미리 해 보세요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span>막혔을 때</h2>
+    <div class="faq">
+      <details><summary>Data(대시보드) 종류가 안 보여요.</summary><div class="a">Claude Data는 유료 요금제(Pro 이상)에서 돼요. Enterprise는 관리자 설정(Organization settings → Artifacts)을 확인해요. 요청문에 "대시보드로 만들어 줘"를 꼭 넣으세요.</div></details>
+      <details><summary>숫자를 눌러도 아무것도 안 떠요.</summary><div class="a">오른쪽 위 소스 버튼을 먼저 열어야 해요. 숫자 밑에 점선이 생긴 뒤에 누르면 출처가 떠요.</div></details>
+      <details><summary>엑셀 시트가 여러 개라 엉뚱한 시트로 만들었어요.</summary><div class="a">요청문에 "[시트 이름] 시트로"를 붙여요. 대시보드 위쪽에 원본 파일 · 시트 · 행 수가 적혀 있어서 맞게 읽었는지 바로 확인할 수 있어요.</div></details>
+      <details><summary>숫자가 내 엑셀 합계랑 달라요.</summary><div class="a">그 숫자를 눌러 수식을 열어 보면 어떤 열을 어떻게 더했는지 보여요. 빈칸 · 중복 행 · '원' 같은 글자가 섞인 칸이 있는지 확인하고, "이 숫자 원본 몇 행으로 계산했어?"라고 물어보세요.</div></details>
+    </div>
+  </section>
+
+  <section data-toc="skip">
+    <h2><span class="n">05</span>출처</h2>
+    <ul class="muted" style="padding-left:18px;line-height:1.8">
+      <li>Anthropic, "Introducing Claude Whiteboards, Claude Sheets, and Claude Data" (2026-11-10) — 2026-11-24 확인</li>
+      <li>대시보드 · 출처 패널 · 질문 답은 2026-11-29에 claude.ai에서 실제로 만든 것이에요. 데이터는 가상 브랜드(허니 뷰티) 예시 데이터이고, 숫자는 원본 엑셀로 검산했어요.</li>
+    </ul>
+  </section>
+
+  <nav class="next">
+    <a href="../52/"><small>← 같이 보면 좋은 편</small>EP.43 할 일 너무 많을 땐, 그냥 던지세요</a>
+    <a href="../../" style="text-align:right"><small>목록</small>전체 회차 보기</a>
+  </nav>
+
+  <div class="cta">
+    <b>실무에서 바로 쓰는 AI 활용법, 하나씩 올려요.</b>
+    <p style="color:#c8ccd6;margin-top:6px;font-size:14px">대행사에서 AI 교육하는 현직 마케터가 정리해요.</p>
+    <a href="https://www.instagram.com/ai.marketing.honey/">인스타에서 팔로우</a>
+  </div>
+
+  <footer>
+    개인 정리 노트예요. Anthropic과는 관계가 없고 협찬받지 않았어요. 2026-11-29 기준이에요. 방문 통계를 위해 Google 애널리틱스를 쓸 수 있어요.
+  </footer>
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
