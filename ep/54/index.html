@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EP.44 Claude가 이제 앱스토어까지 먹었어요 · 이거 모르는 마케터 없게 해주세요</title>
+<meta name="description" content="Claude 대화창에서 말로 만든 앱을 버튼 한 번에 내 컴퓨터 앱으로 설치하는 법. 그대로 복사하는 요청문 · 설치 방법 · 권한 3단계 · 앱에 AI 붙이기 · 막혔을 때.">
+<meta property="og:title" content="EP.44 Claude가 이제 앱스토어까지 먹었어요">
+<meta property="og:description" content="말로 만든 앱을 내 Dock에 — 폴더 정리 앱 요청문 + 설치 · 권한 정리.">
+<meta property="og:image" content="https://ai-marketing-honey.vercel.app/assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="../../assets/img/logo.svg">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/config.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="../../"><img src="../../assets/img/logo.svg" alt="" width="26" height="26">이거 모르는 마케터 없게 해주세요</a>
+    <a class="handle" href="https://www.instagram.com/ai.marketing.honey/" aria-label="인스타그램 @ai.marketing.honey" title="@ai.marketing.honey"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+  </header>
+
+  <div class="hero">
+    <span class="chip">EP.44 · Claude 앱으로 설치</span>
+    <h1>Claude가 이제<br><span class="hl">앱스토어까지 먹었어요</span></h1>
+    <p class="lead">필요한 앱을 찾아 받지 않아도 돼요. <b>Claude에게 말로 만들고, '앱으로 설치' 한 번이면</b> 내 컴퓨터에 아이콘이 생기는 진짜 앱이 돼요. 브라우저 앱은 못 하던 내 파일 정리도 하고, 앱 안에 AI도 API 키 없이 붙일 수 있어요.</p>
+    <figure class="shot"><img src="../../assets/img/ep54/app.jpg" alt="예시 파일 34개를 7칸 서랍으로 정리한 3D 서랍장 앱" width="1100" height="712" loading="lazy"><figcaption>실제로 만들어 설치한 '착착 정리' 앱 — 다운로드 폴더 예시 파일 34개를 7칸 서랍으로 정리한 화면</figcaption></figure>
+    <div class="meta"><span class="chip ghost">요청문</span><span class="chip ghost">설치 방법</span><span class="chip ghost">권한 3단계</span><span class="chip ghost">앱에 AI 붙이기</span><span class="chip ghost">막혔을 때</span></div>
+  </div>
+
+  <nav class="toc" data-auto></nav>
+
+  <section>
+    <h2><span class="n">01</span>폴더 정리 앱 만드는 요청문</h2>
+    <div class="tool" id="t1">
+      <span class="num">1</span>
+      <h3>3D 서랍장 '착착 정리' 앱</h3>
+      <p class="lead">영상 속 앱을 다시 만드는 요청문이에요. 다운로드 폴더 파일을 이름 · 종류로 보고 서랍에 넣어요</p>
+      <div class="links"><a href="https://claude.com/download" target="_blank" rel="noopener">Claude 데스크톱 앱</a><a href="https://claude.com/resources/articles/install-as-app" target="_blank" rel="noopener">공식 안내</a></div>
+      <p><b>준비물</b>: Claude 데스크톱 앱(맥 · 윈도우, 최신 버전), 정리할 폴더</p>
+      <p class="lab">새 대화에 붙여 넣고 👇</p>
+      <div class="prompt dark" id="t1-app"><div class="label">폴더 정리 앱 요청문</div><pre>다운로드 폴더 정리 앱을 만들어 줘. '앱으로 설치'해서 내 컴퓨터 앱으로 쓸 거야.
+
+- 정리할 폴더: [~/Downloads]
+- 화면: 3D 서랍장(Three.js). 서랍 칸은 캡처 · 견적·계약 · 시안·이미지 · 엑셀·데이터 · 문서 · 영상 · 압축 · 기타
+- 파일 이름과 확장자로 칸을 정해 줘. '지금 정리'를 누르면 파일 카드가 날아가서 맞는 서랍에 들어가고, 서랍 앞판에 칸 이름과 개수가 보이게.
+- '켜 두기'를 켜면 새 파일이 들어올 때마다 바로 정리하고 알림을 띄워 줘.
+- 같은 이름이 있으면 덮어쓰지 말고 (2)를 붙여 줘. '되돌리기'로 방금 옮긴 파일을 원래 자리로.
+- 파일은 절대 지우지 말고 옮기기만 해 줘.
+- 서랍을 누르면 옆에 '이 서랍에 물어보기' 창이 열리고, 서랍 속 파일(PDF · CSV · TXT)을 읽어서 Claude가 답하게 해 줘. 견적·계약 서랍에는 '제일 싼 곳 골라 줘' 버튼.
+- Dock 아이콘은 꿀색 서랍 모양으로 그려 줘.</pre><div class="tip">[ ] 칸만 바꾸면 돼요. 처음엔 다운로드 폴더를 복사한 테스트 폴더로 해 보세요.</div></div>
+      <p class="result">✅ 받는 결과: 대화 옆에 3D 서랍장 앱(아티팩트)이 생겨요. 아래 2번처럼 설치하면 Dock(윈도우는 시작 메뉴 · 작업 표시줄)에 아이콘이 생기고, 그 앱에서 진짜 폴더를 정리해요.</p>
+      <p>💡 마음에 안 드는 곳은 같은 대화에 "서랍 색 바꿔 줘", "칸 하나 더" 처럼 말하면 돼요. 고친 내용은 설치한 앱에도 자동으로 반영돼요.</p>
+      <p>⚠️ 영상의 '견적서 서랍에 물어보기' 장면은 예시 화면이에요. 예시 견적서 3장(A 220만 · B 210만 · C 190만, 모두 가상 브랜드)으로 보여 드렸어요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>버튼 한 번, 내 컴퓨터 앱으로 설치</h2>
+    <div class="tool" id="t2">
+      <span class="num">2</span>
+      <h3>앱으로 설치(Install as app)</h3>
+      <p class="lead">2026년 11월 24일에 나온 기능이에요. 맥 · 윈도우 Claude 데스크톱 앱, 모든 요금제에 베타로 열리는 중이에요</p>
+      <figure class="shot"><img src="../../assets/img/ep54/install.jpg" alt="'착착 정리' 아티팩트를 앱으로 설치하시겠습니까? 확인 창" width="1000" height="290" loading="lazy"><figcaption>설치를 누르면 뜨는 확인 창(실제 화면)</figcaption></figure>
+      <p><b>순서</b></p>
+      <p>① 데스크톱 앱에서 만든 아티팩트를 열어요.<br>② 공유(Share) 메뉴 → <b>Install as app</b>을 눌러요. 앱 안에 [앱으로 설치] 버튼이 있으면 그걸 눌러도 돼요.<br>③ 확인 창에서 '설치' → 아이콘이 반짝 하고 Dock에 들어와요.</p>
+      <p class="result">✅ 받는 결과: 자기 아이콘과 자기 창이 있는 앱. 대화 목록을 뒤져서 다시 찾을 필요가 없어요. 패키징 · 서명 · API 키 · 따로 가입은 필요 없어요.</p>
+      <p>💡 원래 대화에서 앱을 고치면, 설치한 앱도 자동으로 업데이트돼요.</p>
+      <p>⚠️ 열 때는 인터넷 연결과 Claude 로그인이 필요해요. Docs · Slides · Sheets로 만든 건 설치가 안 돼요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>권한 3단계 · 전체 접근은 내가 만든 앱에만</h2>
+    <div class="tool" id="t3">
+      <span class="num">3</span>
+      <h3>앱마다 권한을 골라요</h3>
+      <p><b>① 기본</b> — 브라우저에서 할 수 있는 만큼만.</p>
+      <p><b>② 앱 권한</b> — 알림 · 전역 단축키 · 항상 위에 뜨는 창 · 메뉴 막대(트레이) 아이콘.</p>
+      <p><b>③ 전체 컴퓨터 접근</b> — 매번 묻지 않고 프로그램을 실행하고 파일을 읽고 · 바꾸고 · 지울 수 있어요. 폴더 정리 앱은 이 권한이 있어야 파일을 옮겨요.</p>
+      <figure class="shot"><img src="../../assets/img/ep54/perm.jpg" alt="'착착 정리' 앱이 이 컴퓨터에서 명령을 실행하도록 허용하시겠습니까? 확인 창" width="800" height="533" loading="lazy"><figcaption>전체 접근을 물어보는 창(실제 화면)</figcaption></figure>
+      <p class="result">✅ 전체 접근은 <b>내가 만든 앱</b>(팀 · 기업 요금제는 같은 조직 사람이 만든 앱)에만 줄 수 있어요.</p>
+      <p>⚠️ Anthropic은 설치 전에 앱을 검사하지 않아요. 남이 만든 앱, 무슨 일을 하는지 모르는 앱엔 전체 접근을 켜지 마세요. 앱을 고쳐 새 버전이 되면 권한을 다시 물어봐요. 전체 접근은 앱의 권한 창에서 언제든 끌 수 있어요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span>앱에 AI 붙이기 — API 키 없이</h2>
+    <div class="tool" id="t4">
+      <span class="num">4</span>
+      <h3>앱 안의 AI가 내 Claude 계정으로 돌아가요</h3>
+      <p class="lead">요약 · 비교 · 분류 · 이름 짓기처럼 앱이 '생각'하는 기능을 넣을 수 있어요</p>
+      <p>예전엔 앱에서 AI를 부르려면 API 키를 발급받고, 카드를 등록하고, 키가 새지 않게 숨겨야 했어요. 설치한 앱은 <b>로그인한 내 Claude 계정</b>으로 AI를 불러요.</p>
+      <p class="lab">앱에 기능을 더할 때 붙이는 한 줄 👇</p>
+      <div class="prompt dark" id="t4-ai"><div class="label">AI 기능 더하기</div><pre>[견적·계약] 서랍을 누르면 그 안의 파일을 읽고, 내 질문에 Claude가 답하는 창을 붙여 줘. 답 첫 줄은 결론 한 문장, 그다음 근거 숫자 2~3줄.</pre></div>
+      <p class="result">✅ 받는 결과: 서랍 옆에 질문 창. API 키 입력 칸이나 결제 등록 없이 바로 써요.</p>
+      <p>⚠️ 공짜 무제한은 아니에요. 앱이 Claude를 부를 때마다 내 요금제 사용량에서 빠져요. 커넥터(지메일 · 노션 등)도 앱에서 쓸 수 있어요.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span>막혔을 때</h2>
+    <div class="faq">
+      <details><summary>Install as app 메뉴가 안 보여요.</summary><div class="a">데스크톱 앱을 최신 버전으로 업데이트해 주세요(웹 · 모바일에는 없어요). 베타라 차례대로 열리는 중이에요. Enterprise는 관리자가 켜야 하고, HIPAA 조직 · 하이브리드 배포는 쓸 수 없어요. Docs · Slides · Sheets 아티팩트도 설치가 안 돼요.</div></details>
+      <details><summary>'명령을 실행하도록 허용하시겠습니까?' 창이 떠요.</summary><div class="a">전체 접근을 묻는 창이에요. 내가 만든 앱이고 무슨 일을 하는지 알 때만 '허용'을 눌러요. 폴더 정리 앱은 허용해야 파일을 옮길 수 있어요. '허용 안 함'을 누르면 그 기능만 막혀요.</div></details>
+      <details><summary>앱을 고쳤더니 허용을 또 물어봐요.</summary><div class="a">정상이에요. 권한은 그 버전에만 적용돼서, 새 버전이 되면 다시 물어봐요.</div></details>
+      <details><summary>설치한 앱은 어떻게 지워요?</summary><div class="a">공식 안내엔 아직 지우는 법이 없어요. 맥에서 해 보니 앱이 홈 폴더의 Applications → Claude Apps 폴더에 생겼고, 그걸 휴지통으로 옮기니 지워졌어요(같은 아티팩트에서 다시 설치도 됐어요). 윈도우는 아직 확인 못 했어요.</div></details>
+      <details><summary>파일이 엉뚱한 서랍에 들어갔어요.</summary><div class="a">바로 '되돌리기'를 누르면 원래 자리로 돌아가요. 그다음 대화에서 "이름에 OO가 들어가면 OO 서랍으로" 처럼 규칙을 하나 더 말해 주세요.</div></details>
+    </div>
+  </section>
+
+  <section data-toc="skip">
+    <h2><span class="n">06</span>출처</h2>
+    <ul class="muted" style="padding-left:18px;line-height:1.8">
+      <li>Anthropic, "Turn artifacts into Mac and Windows apps" (2026-11-24) — 2026-11-30 확인</li>
+      <li>앱 · 설치 화면 · 허용 창은 이 계정에서 2026-11-29~30에 실제로 만들고 설치한 것이에요(맥, Claude 데스크톱 7.37). 정리한 파일은 예시 파일이에요.</li>
+    </ul>
+  </section>
+
+  <nav class="next">
+    <a href="../52/"><small>← 같이 보면 좋은 편</small>EP.43 할 일 너무 많을 땐, 그냥 던지세요</a>
+    <a href="../../" style="text-align:right"><small>목록</small>전체 회차 보기</a>
+  </nav>
+
+  <div class="cta">
+    <b>실무에서 바로 쓰는 AI 활용법, 하나씩 올려요.</b>
+    <p style="color:#c8ccd6;margin-top:6px;font-size:14px">대행사에서 AI 교육하는 현직 마케터가 정리해요.</p>
+    <a href="https://www.instagram.com/ai.marketing.honey/">인스타에서 팔로우</a>
+  </div>
+
+  <footer>
+    개인 정리 노트예요. Anthropic · Apple과는 관계가 없고 협찬받지 않았어요. 2026-11-30 기준이에요. 방문 통계를 위해 Google 애널리틱스를 쓸 수 있어요.
+  </footer>
+</div>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
