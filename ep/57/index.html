@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <!-- 폴더 57 · EP.46 · 2026-12-09 발행 -->
 <title>EP.46 홈페이지 밤티, 디자인 스킬부터 깔지 마세요 · 이거 모르는 마케터 없게 해주세요</title>
-<meta name="description" content="좋아하는 무드의 브랜드를 던지고 공통점부터 찾게 한 프롬프트 전문 · 찾아낸 공통점 7가지 · 글꼴 · 사진 · 메뉴까지 비교할 항목 · 보너스로 Claude Design 브랜드 규칙.">
+<meta name="description" content="좋아하는 무드의 브랜드를 던지고 공통점부터 찾게 한 프롬프트 전문 · 찾아낸 공통점 7가지 · 글꼴 · 사진 · 메뉴까지 비교할 항목.">
 <meta property="og:title" content="EP.46 홈페이지 밤티, 디자인 스킬부터 깔지 마세요">
 <meta property="og:description" content="좋아하는 무드의 브랜드 던지고 → 공통점부터 → 그 규칙대로 다시 만든 홈페이지.">
 <meta property="og:image" content="https://ai-marketing-honey.vercel.app/assets/img/og.jpg">
@@ -28,7 +28,7 @@
     <h1>홈페이지 밤티,<br><span class="hl">디자인 스킬부터 깔지 마세요</span></h1>
     <p class="lead">AI한테 홈페이지를 그냥 시키면 가운데 큰 제목에 버튼 두 개, 숫자 세 칸이 붙은 비슷한 화면이 나와요. 유명한 디자인 스킬을 깔면 그 틀은 빠지지만, 이번엔 스킬 결과끼리 또 비슷해져요. 그래서 <b>평소 좋아하던 무드의 브랜드 몇 개를 던지고, 공통점부터 찾게 한 다음</b> 그 규칙대로 다시 만들었어요.</p>
     <figure class="shot"><img src="../../assets/img/ep57/before_after_v6.jpg" alt="위는 AI한테 그냥 시킨 허니 뷰티 홈페이지(크림 바탕 · 큰 제목 · 둥근 버튼 둘 · 숫자 세 칸), 아래는 브랜드를 던지고 다시 만든 홈페이지(왼쪽 꿀 흐르는 화면 · 오른쪽 검정 바탕 벌집)" width="1100" height="1400" loading="lazy"><figcaption>위: 그냥 시킨 홈페이지 · 아래: 브랜드를 던지고 공통점대로 다시 만든 홈페이지(허니 뷰티는 가상 브랜드예요)</figcaption></figure>
-    <div class="meta"><span class="chip ghost">프롬프트 전문</span><span class="chip ghost">공통점 7가지</span><span class="chip ghost">비교할 항목</span><span class="chip ghost">보너스 · Claude Design</span></div>
+    <div class="meta"><span class="chip ghost">프롬프트 전문</span><span class="chip ghost">공통점 7가지</span><span class="chip ghost">비교할 항목</span><span class="chip ghost">막혔을 때</span></div>
   </div>
 
   <nav class="toc" data-auto></nav>
@@ -79,73 +79,30 @@
   </section>
 
   <section>
-    <h2><span class="n">03</span>보너스 · 만든 사이트로 Claude Design 브랜드 규칙</h2>
-    <div class="tool" id="t2">
-      <span class="num">2</span>
-      <h3>Claude Design · 디자인 시스템</h3>
-      <p class="lead">사이트 캡처를 올리면 색 · 글꼴 · 버튼 · 카드 모양을 읽어서 규칙으로 묶어 줘요</p>
-      <div class="links"><a href="https://claude.ai/design" target="_blank" rel="noopener">Claude Design</a><a href="https://support.claude.com/en/articles/14604397" target="_blank" rel="noopener">디자인 시스템 도움말(공식)</a></div>
-      <p><b>준비물</b>: Claude Pro 이상 요금제, 우리 사이트 화면 캡처 1장(찍는 요령은 아래 04번)</p>
-      <p><b>①</b> Claude Design에서 <b>디자인 시스템 → 새 디자인 시스템</b>을 열어요.<br><b>②</b> 'Claude 사용' → <b>브랜드 파일 업로드</b>에 캡처를 올리고, 아래 한 줄을 같이 보내요.</p>
-      <figure class="shot"><img src="../../assets/img/ep57/upload.jpg" alt="가상 브랜드 허니 뷰티 사이트 캡처와 요청문을 함께 보낸 화면" width="800" height="1001" loading="lazy"><figcaption>실제로 보낸 캡처와 요청문 — 허니 뷰티는 우리가 만든 가상 브랜드 예시 페이지예요</figcaption></figure>
-      <p class="lab">복붙용 👇</p>
-      <div class="prompt dark" id="t2-ask"><div class="label">캡처와 같이 보내는 한 줄</div><pre>이 화면 캡처 한 장이 우리 브랜드 사이트야. 여기서 색, 글꼴, 버튼, 카드 모양을 읽어서 디자인 시스템을 채워 줘. 값은 캡처에서 보이는 대로 추정해도 돼.</pre><div class="tip">진짜 글꼴 이름이나 브랜드 색 코드를 알면 뒤에 한 줄 더 붙여요. 예: "제목 글꼴은 [글꼴 이름], 대표 색은 [#색 코드]야."</div></div>
-      <figure class="shot"><img src="../../assets/img/ep57/system.jpg" alt="완성된 Honey Beauty 디자인 시스템 첫 화면 — 큰 고딕 제목과 베이지 · 꿀색 · 검정 색 칸, 벌집 무늬" width="1100" height="334" loading="lazy"><figcaption>약 2분 뒤 완성된 'Honey Beauty' 디자인 시스템</figcaption></figure>
-      <p class="result">✅ 받는 결과: 이번 시연에선 약 2분 뒤 색 16개 · 글자 스타일 9개 · 버튼 세 가지(사진 위 흰 버튼 · 테두리 버튼 · 꿀색 밑줄 링크) · 상품 카드 · 문구 규칙이 생겼어요. 모서리는 전부 직각, 그림자 없음까지 읽었어요. 한글 · 본문 · 버튼 글꼴 Pretendard는 이름까지 맞혔고, 영어 제목 글꼴(Bricolage Grotesque)은 못 맞혀서 전부 Pretendard 하나로 봤어요. 바탕은 #F5F3F0(사이트 #F6F5F3)처럼 거의 같은 값으로 읽었어요.</p>
-      <figure class="shot"><img src="../../assets/img/ep57/fonts.jpg" alt="디자인 시스템 글꼴 목록 — display · heading 모두 Pretendard" width="1000" height="1072" loading="lazy"><figcaption>글꼴 목록 — 한글 글꼴 Pretendard는 맞혔고, 영어 제목 글꼴은 놓쳤어요</figcaption></figure>
-      <p class="caution">⚠️ 캡처에서 읽은 값은 '추정'이에요. Claude도 직접 "글꼴은 보이는 대로 짐작한 것"이라고 적어 줬어요. 브랜드 가이드가 있으면 색 코드 · 글꼴 이름을 꼭 확인하고, 다르면 "이 값으로 바꿔 줘"라고 고쳐요.</p>
-    </div>
+    <h2><span class="n">03</span>브랜드 첫 화면 캡처 요령</h2>
+    <p class="muted" style="margin-bottom:12px">Claude는 캡처에 보이는 것만 읽어요. 공통점은 첫 화면에서 찾으니까, 첫 화면만 깨끗하게 찍으면 돼요.</p>
+    <div class="card"><b>① 맨 위 첫 화면만</b><p class="muted" style="margin:4px 0 0">스크롤을 내리지 않은 첫 화면이면 충분해요. 사진 · 메뉴 · 로고 · 버튼이 한 번에 보이는 자리예요.</p></div>
+    <div class="card" style="margin-top:10px"><b>② PC 화면으로</b><p class="muted" style="margin:4px 0 0">휴대폰 화면은 사진이 잘리고 메뉴가 접혀서 배치를 비교하기 어려워요.</p></div>
+    <div class="card" style="margin-top:10px"><b>③ 팝업 · 쿠키 배너는 닫고</b><p class="muted" style="margin:4px 0 0">이벤트 팝업 색이나 문구가 그 브랜드의 규칙처럼 잡힐 수 있어요.</p></div>
+    <div class="card" style="margin-top:10px"><b>④ 무드가 비슷한 곳끼리 3~5곳</b><p class="muted" style="margin:4px 0 0">결이 너무 다른 브랜드를 섞으면 공통점이 흐려져요. '이 느낌 좋다' 싶은 곳끼리 묶어요.</p></div>
   </section>
 
   <section>
-    <h2><span class="n">04</span>캡처 잘 찍는 요령</h2>
-    <p class="muted" style="margin-bottom:12px">Claude는 캡처에 보이는 것만 읽어요. 이번에 잘 읽힌 캡처는 이렇게 찍었어요.</p>
-    <figure class="shot"><img src="../../assets/img/ep57/site.jpg" alt="허니 뷰티 예시 사이트 전체 캡처 — 첫 화면, 상품 카드 4개, 저널 띠" width="1100" height="2069" loading="lazy"><figcaption>이번에 올린 캡처 — 로고 · 메뉴 · 큰 제목 · 버튼 두 종류 · 상품 카드 · 저널 띠가 한 장에 다 보여요</figcaption></figure>
-    <div class="card"><b>① 한 장에 '부품'이 다 보이게</b><p class="muted" style="margin:4px 0 0">로고 · 메뉴 · 큰 제목 · 본문 · 버튼 · 카드가 같이 보이는 첫 화면에서 찍어요. 버튼이 두 종류(꽉 찬 버튼 · 테두리 버튼)면 둘 다 들어오게요. 화면에 없는 건 규칙에도 안 생겨요.</p></div>
-    <div class="card" style="margin-top:10px"><b>② PC 화면 · 확대 100%로</b><p class="muted" style="margin:4px 0 0">휴대폰 화면보다 PC 브라우저 화면이 제목 · 본문 크기 차이가 잘 보여요. 이번 캡처는 가로 1280px 화면이었어요.</p></div>
-    <div class="card" style="margin-top:10px"><b>③ 팝업 · 쿠키 배너 · 채팅 버튼은 닫고</b><p class="muted" style="margin:4px 0 0">이벤트 팝업 색이 브랜드 색으로 잘못 읽힐 수 있어요. 깨끗한 화면으로 찍어요.</p></div>
-    <div class="card" style="margin-top:10px"><b>④ 아는 값은 글로 덧붙이기</b><p class="muted" style="margin:4px 0 0">캡처로는 글꼴 이름 · 색 코드를 '짐작'해요. 진짜 값을 알면 요청문에 같이 적는 게 제일 정확해요.</p></div>
-  </section>
-
-  <section>
-    <h2><span class="n">05</span>주소만 주면 안 되는 이유</h2>
-    <p>사이트 주소 한 줄이면 더 편할 것 같지만, 이번 시험에선 <b>주소로는 글자만 읽혔어요.</b></p>
-    <div class="card" style="margin-top:10px"><b>새 디자인 시스템 메뉴에 주소 칸이 없어요</b><p class="muted" style="margin:4px 0 0">가져올 수 있는 곳은 코드 · 슬라이드 · 문서 · 로고 · Figma · 연결 앱 · 업로드 파일 · 화면 캡처예요(공식 도움말 기준).</p></div>
-    <div class="card" style="margin-top:10px"><b>채팅에 주소를 주면 글자만 받아 와요</b><p class="muted" style="margin:4px 0 0">웹 읽기는 페이지의 글만 가져와서 색 · 글꼴 · 버튼 모양을 알 수 없어요. 그래서 Claude가 "브라우저(Claude in Chrome)를 써도 되냐"고 물었고, 허락하지 않았더니 짐작한 값을 사이트 값처럼 넣지 않겠다며 멈췄어요.</p></div>
-    <p class="result">✅ 그래서 캡처 한 장이 제일 빨라요. 보이는 그대로를 읽으니까요.</p>
-  </section>
-
-  <section>
-    <h2><span class="n">06</span>요금제 · 고르는 위치</h2>
-    <div class="tool" id="t3">
-      <span class="num">3</span>
-      <h3>새 디자인에서 규칙 고르기</h3>
-      <p class="lead">배너든 발표 자료든, 시작할 때 이 칸만 고르면 돼요</p>
-      <p><b>①</b> Claude Design에서 새 디자인을 열어요.<br><b>②</b> 가운데 <b>'디자인 시스템 선택…'</b>을 누르고 내 시스템(예: Honey Beauty)을 골라요. 한 번 고르면 다음 새 디자인에도 '디자인 시스템: Honey Beauty'로 기억돼 있었어요.<br><b>③</b> 평소처럼 요청문을 보내요.</p>
-      <figure class="shot"><img src="../../assets/img/ep57/picker.jpg" alt="새 디자인 화면의 디자인 시스템 선택 메뉴에서 Honey Beauty가 체크된 모습" width="600" height="265" loading="lazy"><figcaption>새 디자인 가운데의 디자인 시스템 메뉴</figcaption></figure>
-      <p class="result">✅ 받는 결과: 같은 요청문인데 베이지 · 검정으로 나눈 첫 화면 · 각진 버튼 · 각진 카드로 우리 사이트 결대로 나와요.</p>
-      <figure class="shot"><img src="../../assets/img/ep57/banner_slide.jpg" alt="Honey Beauty 디자인 시스템을 골라 만든 정사각 배너와 발표 자료 첫 장" width="1100" height="390" loading="lazy"><figcaption>같은 규칙을 골라 실제로 만든 배너(약 1분 20초)와 발표 자료 첫 장(약 1분) — 상품 · 가격은 가상 브랜드 예시예요</figcaption></figure>
-      <p class="caution">⚠️ <b>디자인 시스템은 Pro 이상(베타)</b>이에요 — Pro · Max · Ultra · Team · Enterprise. Claude Design 자체는 무료 요금제에서도 열리지만, 디자인 시스템 만들기 · 고르기는 안 돼요. 일반 Claude 채팅의 + 메뉴에는 이 칸이 없어요.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2><span class="n">07</span>막혔을 때</h2>
+    <h2><span class="n">04</span>막혔을 때</h2>
     <div class="faq">
-      <details><summary>'디자인 시스템' 메뉴가 안 보여요.</summary><div class="a">무료 요금제면 안 보여요. 디자인 시스템은 Pro · Max · Ultra · Team · Enterprise에서 베타로 열려 있어요.</div></details>
-      <details><summary>'디자인 시스템 선택…' 칸이 안 보여요.</summary><div class="a">일반 채팅이 아니라 Claude Design의 새 디자인 화면에서 찾아요. 대화를 이미 시작했다면 새 디자인을 하나 더 열어요.</div></details>
-      <details><summary>글꼴이 우리 사이트랑 달라요.</summary><div class="a">캡처로는 짐작이라 그래요. 디자인 시스템 채팅에 "제목 글꼴은 [글꼴 이름]으로 바꿔 줘"라고 보내요. 이번에도 한글 글꼴은 맞혔지만 영어 제목 글꼴은 놓쳤어요. 짐작이라 이렇게 틀릴 수 있어요.</div></details>
-      <details><summary>색이 조금 달라요.</summary><div class="a">캡처에서 읽은 값이라 색 코드가 조금 다를 수 있어요(이번엔 #D9902B → #d88f2a). 브랜드 가이드 색 코드를 알려 주고 바꿔 달라고 해요.</div></details>
+      <details><summary>브랜드 이름만 보냈더니 색 · 글꼴을 모른대요.</summary><div class="a">이름만으로는 홈페이지를 글로만 읽어서 색 · 글꼴 · 사진 분위기를 못 봐요. 이번에도 그랬어요. 첫 화면 캡처를 꼭 같이 올려요.</div></details>
+      <details><summary>공통점이 '깔끔함 · 미니멀' 같은 말로만 나와요.</summary><div class="a">위 프롬프트 1)처럼 사진 · 글 · 글꼴 · 색 · 메뉴 · 버튼 · 상품 목록 · 움직임을 항목별로 물어요. 그래야 '사진이 화면 끝까지 꽉 차요'처럼 바로 따라 할 수 있는 규칙으로 받아요.</div></details>
+      <details><summary>영어 세리프 제목이 나와서 외국 사이트 같아요.</summary><div class="a">"글꼴은 깔끔한 한글 고딕 한 가지로. 크고 좁은 영어 세리프 제목은 쓰지 마." 이 줄을 프롬프트 3)에 꼭 넣어요.</div></details>
+      <details><summary>또 큰 제목 + 버튼 두 개 화면이 나와요.</summary><div class="a">"방금 화면을 2)에서 정리한 규칙과 하나씩 비교해서, 안 맞는 곳만 고쳐 줘."라고 이어서 보내요.</div></details>
     </div>
   </section>
 
   <section data-toc="skip">
-    <h2><span class="n">08</span>출처</h2>
+    <h2><span class="n">05</span>출처</h2>
     <ul class="muted" style="padding-left:18px;line-height:1.8">
-      <li>Claude 도움말 — 디자인 시스템(<a href="https://support.claude.com/en/articles/14604397" target="_blank" rel="noopener">14604397</a>) · Claude Design 요금제(<a href="https://support.claude.com/en/articles/14604416" target="_blank" rel="noopener">14604416</a>) — 2026-12-07 확인</li>
       <li>홈페이지 첫 화면(전 · 후)과 스킬 비교는 2026-12-08에 실제로 만든 것이에요. 다른 브랜드 홈페이지는 공통점을 찾으려고 첫 화면만 봤어요.</li>
       <li>사진은 GPT 이미지로 만들었고, 꿀 흐르는 화면과 벌집 움직임은 그 사진을 코드로 움직인 거예요(유료 영상 생성 아님).</li>
-      <li>디자인 시스템 · 후 결과 · 고르는 화면 · 배너 · 발표 자료는 2026-12-08에, 전(규칙 없이) 결과는 2026-12-07에 claude.ai에서 실제로 만든 것이에요. 허니 뷰티는 우리가 만든 가상 브랜드 예시 페이지예요.</li>
+      <li>허니 뷰티는 우리가 만든 가상 브랜드 예시 페이지예요.</li>
     </ul>
   </section>
 
